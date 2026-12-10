@@ -19,6 +19,10 @@ Merge sort does not need the data to be pre-sorted, but the input must be valid.
 | The list has 1–20 items | "Add item" is blocked at 20, "Sort" is blocked when the list is empty |
 
 ### What the user will see
+- A section to create a list of items for it to be sorted
+- A random item generator for faster and easier creation of list of items
+- Visualization of the merge sort using bars and animation
+- A list of sorted items at the end as a result
 
 ## Problem Breakdown & Computational Thinking
 ### Decomposition
@@ -74,8 +78,8 @@ flowchart TD
 ```
 
 ## Demo video/gif/screenshot of test
-
-(You can add a flowchart and write the four pillars of computational thinking briefly in bullets)
+https://github.com/user-attachments/assets/e9307bb3-dbc9-4142-afad-9e6cdd36fce3
+<sub>*Note: random items in this demo were generated, so some may be unrealistic.*</sub>
 
 ## Steps to Run (local) + requirements.txt 
 
