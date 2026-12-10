@@ -1,18 +1,85 @@
 # CISC121_Project
 
 ## Chosen Problem (1-2 sentences) 
+Problem #4 (Move-In Packing Priority) was chosen for this project, which sorts a list of items by their given priority score to make sure the order of packing/unpacking makes sense.
 
 ## Chosen Algorithm (name + why it fits)
+Merge sort was chosen for this problem set due to multiple reasons. The biggest one was that it is stable, and with a potential for items to have the same priority score, a stable sort helps keep their original order. Furthermore, merge sort always runs on O(n log n) while quick sort has a worst case of O(n²), leading to a choice of favouring merge over quick sort.
 
-## Demo video/gif/screenshot of test
+### Preconditions
+Merge sort does not need the data to be pre-sorted, but the input must be valid. The app checks this before sorting:
+
+| Precondition | How the app enforces it |
+|---|---|
+| Every item has a name | Empty names are rejected with an error message |
+| Weight must be greater than 0 and at most 100 kg / 220 lb | Non-numbers and out-of-range values are rejected with an error message |
+| Weight has at most 2 decimals | Automatically rounded if decimals exceed 2 |
+| All weights are in the same unit | Converted to kg (rounded to 2 decimals) before scoring |
+| Fragility is a whole number from 1 to 5 | Entered with a slider, so invalid values are impossible |
+| The list has 1–20 items | "Add item" is blocked at 20, "Sort" is blocked when the list is empty |
+
+### What the user will see
 
 ## Problem Breakdown & Computational Thinking
+### Decomposition
+1. User adds items (name, weight + unit, fragility) or generates random items
+2. Validate each item and show an error message if something is wrong
+3. Convert all weights to kg (rounded to 2 decimals)
+4. Calculate each item's priority score based on the chosen mode (weight-first or fragility-first)
+5. Merge sort the items by score:
+   - Split the list in half, again and again, until each part has 1 item
+   - Merge the parts back together in sorted order
+6. Flip the order if Unpacking mode is chosen
+7. Show the final packing/unpacking list to the user
+
+### Pattern Recognition
+- The same **split** step repeats on every half until each piece has 1 item
+- The same **merge** step repeats at every level: compare the first item of each half, take the one with the higher score, and repeat until one half is empty, then add the leftovers
+- A list of n items goes through about log₂(n) levels of splitting and merging
+
+### Abstraction
+**Shown to the user:**
+- Items as labelled boxes (name, weight, fragility), or bars for the random simulation
+- Which parts are being split and merged
+- Which two items are being compared at each step
+- The final ordered list and each item's score
+
+**Hidden from the user:**
+- The kg/lb conversion maths
+- The recursion and how the computer keeps track of it
+
+### Algorithm Design (Input → Processing → Output)
+- **Input (GUI):** text box for name, number box for weight, kg/lb dropdown, fragility slider (1–5), "Add item", "Remove", "Clear all", random generator (1–20 items), sort mode, packing/unpacking choice
+- **Processing:** validate → convert to kg → calculate score → merge sort → flip if unpacking
+- **Output (GUI):** step-by-step simulation, then the final ordered list with scores
+
+**Data structure:** a Python list of dictionaries, one per item:
+`{"label": str, "weight": float, "unit": str, "weight_kg": float, "fragility": int, "score": float}`
+
+### Flowchart
+```mermaid
+flowchart TD
+    A[Start] --> B[User adds items or generates random items]
+    B --> C{Is input valid?}
+    C -- No --> D[Show error message]
+    D --> B
+    C -- Yes --> E[Convert weights to kg]
+    E --> F[Calculate priority scores]
+    F --> G[Merge sort by score]
+    G --> H{Unpacking mode?}
+    H -- Yes --> I[Flip the order]
+    H -- No --> J[Show sorted list]
+    I --> J
+    J --> K[End]
+```
+
+## Demo video/gif/screenshot of test
 
 (You can add a flowchart and write the four pillars of computational thinking briefly in bullets)
 
 ## Steps to Run (local) + requirements.txt 
 
-## Hugging Face Link
+## Render Link
 
 ## Testing (what you tried + edge cases) 
 
