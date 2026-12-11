@@ -79,10 +79,16 @@ flowchart TD
 
 ## Demo video/gif/screenshot of test
 https://github.com/user-attachments/assets/e9307bb3-dbc9-4142-afad-9e6cdd36fce3
+
 <sub>*Note: random items in this demo were generated, so some may be unrealistic.*</sub>
 
 ## Steps to Run (local) + requirements.txt 
-
+1. Download the project or clone the repository
+2. Install the required package (requirement.txt)
+3. Run the app.py
+4. Open the link shown in the terminal (usually **http://localhost:7860**)
+5. To stop the app, press **Ctrl + C** in the terminal
+   
 ## Render Link
 
 ## Testing (what you tried + edge cases) 
