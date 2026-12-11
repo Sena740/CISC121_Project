@@ -1,6 +1,6 @@
 # CISC121_Project
 
-## Chosen Problem (1-2 sentences) 
+## Chosen Problem
 Problem #4 (Move-In Packing Priority) was chosen for this project, which sorts a list of items by their given priority score to make sure the order of packing/unpacking makes sense.
 
 ## Chosen Algorithm (name + why it fits)
@@ -93,6 +93,15 @@ https://github.com/user-attachments/assets/e9307bb3-dbc9-4142-afad-9e6cdd36fce3
 https://cisc121-project-mlbr.onrender.com/
 
 ## Testing (what you tried + edge cases) 
+The following actions would result in an error message:
+- Invalid inputs such as no label or weight value, strings for weights, or input of 0 or negative integer for weight
+- Surpassing the weight limit of 100kg/220lb
+- Trying to add more items after the limit (20 items max)
+
+The following actions would result in a fix:
+- Using more than 2 decimals for the weight value
+
+
 
 ## Author & AI Acknowledgment (sources + AI use, if any) 
 ### Sources
