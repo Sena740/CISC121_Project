@@ -80,7 +80,7 @@ flowchart TD
 ## Demo video/gif/screenshot of test
 https://github.com/user-attachments/assets/e9307bb3-dbc9-4142-afad-9e6cdd36fce3
 
-<sub>*Note: random items in this demo were generated, so some may be unrealistic.*</sub>
+<sub>*Note: This video was compressed to fit GitHub's 10 MB upload limit, so it may look slightly less sharp than the actual app.*</sub>
 
 ## Steps to Run (local) + requirements.txt 
 1. Download the project or clone the repository
@@ -109,6 +109,9 @@ The following actions would result in a fix:
 - Using more than 2 decimals for the weight value (will automatically round to the nearest second decimal point)
 - Items entered in kg and lb are converted to kg before scoring, so they compare fairly
 
+https://github.com/user-attachments/assets/51d80517-4a4d-4b90-ad00-60ca7b4d3442
+
+<sub>*Note: This video was compressed to fit GitHub's 10 MB upload limit, so it may look slightly less sharp than the actual app.*</sub>
 ## Author & AI Acknowledgment (sources + AI use, if any) 
 ### Sources
 - Merge sort base structure adapted from the CISC 121 course sample code
