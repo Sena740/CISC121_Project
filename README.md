@@ -2,6 +2,7 @@
 
 ## Chosen Problem
 Problem #4 (Move-In Packing Priority) was chosen for this project, which sorts a list of items by their given priority score to make sure the order of packing/unpacking makes sense.
+For the priority score, each item gets one score from its weight and fragility, where the chosen factor (weight or fragility) decides the order and the other only breaks ties.
 
 ## Chosen Algorithm (name + why it fits)
 Merge sort was chosen for this problem set due to multiple reasons. The biggest one was that it is stable, and with a potential for items to have the same priority score, a stable sort helps keep their original order. Furthermore, merge sort always runs on O(n log n) while quick sort has a worst case of O(n²), leading to a choice of favouring merge over quick sort.
@@ -22,6 +23,11 @@ Merge sort does not need the data to be pre-sorted, but the input must be valid.
 - A section to create a list of items for it to be sorted
 - A random item generator for faster and easier creation of list of items
 - Visualization of the merge sort using bars and animation
+  - **Bar height** = priority (the tallest bar is #1, the top priority)
+  - **#number above each bar** = its final position in the sorted order
+  - **Grey** = waiting, **Blue** = the section currently being merged,
+    **Yellow** = the two items being compared, **Green** = fully sorted
+  - A step counter and a comparison counter above the bars
 - A list of sorted items at the end as a result
 
 ## Problem Breakdown & Computational Thinking
@@ -43,7 +49,6 @@ Merge sort does not need the data to be pre-sorted, but the input must be valid.
 
 ### Abstraction
 **Shown to the user:**
-- Items as labelled boxes (name, weight, fragility), or bars for the random simulation
 - Which parts are being split and merged
 - Which two items are being compared at each step
 - The final ordered list and each item's score
@@ -51,37 +56,43 @@ Merge sort does not need the data to be pre-sorted, but the input must be valid.
 **Hidden from the user:**
 - The kg/lb conversion maths
 - The recursion and how the computer keeps track of it
+- Priority score
 
 ### Algorithm Design (Input → Processing → Output)
-- **Input (GUI):** text box for name, number box for weight, kg/lb dropdown, fragility slider (1–5), "Add item", "Remove", "Clear all", random generator (1–20 items), sort mode, packing/unpacking choice
+- **Input (GUI):** text box for name, number box for weight, kg/lb dropdown, fragility buttons (1–5), "Add item", "Remove", "Clear all", random generator (1–20 items), sort mode, packing/unpacking choice
 - **Processing:** validate → convert to kg → calculate score → merge sort → flip if unpacking
-- **Output (GUI):** step-by-step simulation, then the final ordered list with scores
+- **Output (GUI):** step-by-step simulation, then the final ordered list
 
 **Data structure:** a Python list of dictionaries, one per item:
-`{"label": str, "weight": float, "unit": str, "weight_kg": float, "fragility": int, "score": float}`
+`{"label": str, "weight": float, "unit": str, "fragility": int, "score": float}`
 
 ### Flowchart
 ```mermaid
 flowchart TD
-    A[Start] --> B[User adds items or generates random items]
-    B --> C{Is input valid?}
+    A[Start] --> B[Add items or generate random items]
+    B --> C{Is the input valid?}
     C -- No --> D[Show error message]
     D --> B
-    C -- Yes --> E[Convert weights to kg]
-    E --> F[Calculate priority scores]
-    F --> G[Merge sort by score]
-    G --> H{Unpacking mode?}
-    H -- Yes --> I[Flip the order]
-    H -- No --> J[Show sorted list]
-    I --> J
-    J --> K[End]
+    C -- Yes --> E[Add item to the list]
+    E --> F[User chooses sort options and presses Sort]
+    F --> G[Convert weights to kg and calculate priority scores]
+    G --> H{Packing or Unpacking?}
+    H -- Packing --> I[Merge sort: highest score first]
+    H -- Unpacking --> J[Merge sort: lowest score first]
+    I --> K[Play the bar animation]
+    J --> K
+    K --> L[Show the sorted list]
+    L --> M[End]
 ```
 ## Steps to Run (local) + requirements.txt 
 1. Download the project or clone the repository
-2. Install the required package (requirement.txt)
-3. Run the app.py
-4. Open the link shown in the terminal (usually **http://localhost:7860**)
-5. To stop the app, press **Ctrl + C** in the terminal
+2. Install the required package (requirements.txt)
+   ```
+   pip install -r requirements.txt
+   ```
+4. Run the app.py
+5. Open the link shown in the terminal (usually **http://localhost:7860**)
+6. To stop the app, press **Ctrl + C** in the terminal
    
 ## Render Link
 https://cisc121-project-mlbr.onrender.com/
