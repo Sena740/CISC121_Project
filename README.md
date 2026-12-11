@@ -99,3 +99,6 @@ https://cisc121-project-mlbr.onrender.com/
 - Merge sort base structure adapted from the CISC 121 course sample code
 - [Gradio documentation](https://www.gradio.app/docs) for the interface components
 - [Sorting Algorithm Visualizer](https://sorting.gru0.dev/) inspiration for the bar-style animation
+### AI Use
+- I used Claude (Anthropic) as a tutor and coding assistant for this project.
+- Anthropic. (2026). *Claude* (Opus 5.5) [Large language model]. https://claude.ai — used as described in AI Use below.
