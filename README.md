@@ -93,15 +93,21 @@ https://github.com/user-attachments/assets/e9307bb3-dbc9-4142-afad-9e6cdd36fce3
 https://cisc121-project-mlbr.onrender.com/
 
 ## Testing (what you tried + edge cases) 
+
+
+
+### Edge cases
 The following actions would result in an error message:
 - Invalid inputs such as no label or weight value, strings for weights, or input of 0 or negative integer for weight
 - Surpassing the weight limit of 100kg/220lb
 - Trying to add more items after the limit (20 items max)
+- Removing an item from an empty list
+- Removing an item by an invalid input (str or invalid number)
+- Sorting with an empty list
 
 The following actions would result in a fix:
-- Using more than 2 decimals for the weight value
-
-
+- Using more than 2 decimals for the weight value (will automatically round to the nearest second decimal point)
+- Items entered in kg and lb are converted to kg before scoring, so they compare fairly
 
 ## Author & AI Acknowledgment (sources + AI use, if any) 
 ### Sources
