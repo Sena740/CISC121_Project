@@ -95,3 +95,7 @@ https://cisc121-project-mlbr.onrender.com/
 ## Testing (what you tried + edge cases) 
 
 ## Author & AI Acknowledgment (sources + AI use, if any) 
+### Sources
+- Merge sort base structure adapted from the CISC 121 course sample code
+- [Gradio documentation](https://www.gradio.app/docs) for the interface components
+- [Sorting Algorithm Visualizer](https://sorting.gru0.dev/) inspiration for the bar-style animation
