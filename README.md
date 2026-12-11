@@ -76,12 +76,6 @@ flowchart TD
     I --> J
     J --> K[End]
 ```
-
-## Demo video/gif/screenshot of test
-https://github.com/user-attachments/assets/e9307bb3-dbc9-4142-afad-9e6cdd36fce3
-
-<sub>*Note: This video was compressed to fit GitHub's 10 MB upload limit, so it may look slightly less sharp than the actual app.*</sub>
-
 ## Steps to Run (local) + requirements.txt 
 1. Download the project or clone the repository
 2. Install the required package (requirement.txt)
@@ -92,9 +86,22 @@ https://github.com/user-attachments/assets/e9307bb3-dbc9-4142-afad-9e6cdd36fce3
 ## Render Link
 https://cisc121-project-mlbr.onrender.com/
 
+## Demo video/gif/screenshot of test
+https://github.com/user-attachments/assets/e9307bb3-dbc9-4142-afad-9e6cdd36fce3
+
+<sub>*Note: This video was compressed to fit GitHub's 10 MB upload limit, so it may look slightly less sharp than the actual app.*</sub>
+
 ## Testing (what you tried + edge cases) 
+### What I tried
+- Typing in sets of items with different varaities
+- Generating different amounts of random items to test multiple results
+- Tested the merge sort based on different priority settings and sorting speed
 
+**Example:** Books 15 kg (fragility 1), TV 15 kg (5), Lamp 3 kg (5), Pillow 1 kg (1)
+- Expected (Weight first, Packing): Books, TV, Lamp, Pillow
+- Actual: Books, TV, Lamp, Pillow
 
+<sub>*See the demo video for what I tested*</sub>
 
 ### Edge cases
 The following actions would result in an error message:
