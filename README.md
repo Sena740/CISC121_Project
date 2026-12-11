@@ -119,4 +119,4 @@ https://github.com/user-attachments/assets/51d80517-4a4d-4b90-ad00-60ca7b4d3442
 - [Sorting Algorithm Visualizer](https://sorting.gru0.dev/) inspiration for the bar-style animation
 ### AI Use
 - I used Claude (Anthropic) as a tutor and coding assistant for this project.
-- Anthropic. (2026). *Claude* (Opus 5.5) [Large language model]. https://claude.ai — used as described in AI Use below.
+- Anthropic. (2026). *Claude* (Opus 5.5) [Large language model]. https://claude.ai 
