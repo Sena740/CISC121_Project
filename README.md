@@ -131,6 +131,7 @@ https://github.com/user-attachments/assets/51d80517-4a4d-4b90-ad00-60ca7b4d3442
 
 <sub>*Note: This video was compressed to fit GitHub's 10 MB upload limit, so it may look slightly less sharp than the actual app.*</sub>
 ## Author & AI Acknowledgment (sources + AI use, if any) 
+**Author:** Sena Nishimura, CISC 121 (Fall 2026)
 ### Sources
 - Merge sort base structure adapted from the CISC 121 course sample code
 - [Gradio documentation](https://www.gradio.app/docs) for the interface components
